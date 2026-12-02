@@ -1,0 +1,285 @@
+{
+    "grid_options": [
+        {
+            "for_day": "Thursday",
+            "post_number": 1,
+            "post_type": "Belief-Shift Carousel",
+            "row": "Thu–Sat",
+            "topic": "Coaching",
+            "option_label": "Value Trap",
+            "source_mix": "Instagram",
+            "belief_shifted": "giving away more value solves conversion -> giving away more value destroys perceived authority",
+            "scroll_stop": "Stops coaches who think heavy content volume will convince skeptical premium prospects.",
+            "slides": [
+                "Free value does not build trust.",
+                "It signals desperation.",
+                "Prospects buy certainty, not information.",
+                "Information creates doubt.",
+                "Authority demands restraint.",
+                "Silence closes premium deals."
+            ],
+            "caption": "More content never fixed a broken pipeline. It just exhausts you while prospects look elsewhere for direction. Real buyers want an architect, not an open-source library. comment FILL",
+            "hashtags": [
+                "high ticket coaching",
+                "coaching business",
+                "offer positioning",
+                "premium clients",
+                "sales psychology",
+                "coaching sales",
+                "business strategy",
+                "client acquisition"
+            ],
+            "dm_trigger": "FILL",
+            "theme_note": "Midnight black canvas with hairline brushed gold borders and razor-sharp white editorial typography.",
+            "post_date": "2026-12-03"
+        },
+        {
+            "for_day": "Thursday",
+            "post_number": 1,
+            "post_type": "Belief-Shift Carousel",
+            "row": "Thu–Sat",
+            "topic": "Coaching",
+            "option_label": "Niche Breadth",
+            "source_mix": "YouTube",
+            "belief_shifted": "broadening your audience brings more buyers -> broadening your audience filters out premium buyers",
+            "scroll_stop": "Stops coaches who dilute their offer trying to appeal to everyone in the market.",
+            "slides": [
+                "You think a wide net catches more.",
+                "It only catches noise.",
+                "Premium buyers ignore generalists.",
+                "They buy absolute specificity.",
+                "Water down the message and lose.",
+                "Precision commands top dollar."
+            ],
+            "caption": "Trying to help everyone makes you invisible to the person willing to pay twenty times your current rate. Stop generalizing your expertise. Narrow the lens. comment FILL",
+            "hashtags": [
+                "high ticket coaching",
+                "coaching business",
+                "offer positioning",
+                "premium clients",
+                "sales psychology",
+                "coaching sales",
+                "business strategy",
+                "client acquisition"
+            ],
+            "dm_trigger": "FILL",
+            "theme_note": "Midnight black canvas with hairline brushed gold borders and razor-sharp white editorial typography.",
+            "post_date": "2026-12-03"
+        },
+        {
+            "for_day": "Thursday",
+            "post_number": 1,
+            "post_type": "Belief-Shift Carousel",
+            "row": "Thu–Sat",
+            "topic": "Coaching",
+            "option_label": "Urgency Flaw",
+            "source_mix": "Instagram + YouTube",
+            "belief_shifted": "forcing urgency closes hesitant leads -> forcing urgency repels sophisticated buyers",
+            "scroll_stop": "Stops coaches who rely on false scarcity and aggressive countdown timers in the DMs.",
+            "slides": [
+                "Scarcity tactics repel high-end buyers.",
+                "They see through the manufactured rush.",
+                "Desperation is loud.",
+                "True authority is indifferent.",
+                "Let the prospect chase you.",
+                "Detachment closes premium slots."
+            ],
+            "caption": "Your calendar is empty because you act like you need the deal more than the prospect needs the transformation. Shift the dynamic completely. comment FILL",
+            "hashtags": [
+                "high ticket coaching",
+                "coaching business",
+                "offer positioning",
+                "premium clients",
+                "sales psychology",
+                "coaching sales",
+                "business strategy",
+                "client acquisition"
+            ],
+            "dm_trigger": "FILL",
+            "theme_note": "Midnight black canvas with hairline brushed gold borders and razor-sharp white editorial typography.",
+            "post_date": "2026-12-03"
+        },
+        {
+            "for_day": "Thursday",
+            "post_number": 1,
+            "post_type": "Belief-Shift Carousel",
+            "row": "Thu–Sat",
+            "topic": "Coaching",
+            "option_label": "Volume Fallacy",
+            "source_mix": "YouTube",
+            "belief_shifted": "more leads fix a broken close rate -> more leads only expose bad positioning faster",
+            "scroll_stop": "Stops coaches who believe traffic acquisition solves poor conversion economics.",
+            "slides": [
+                "Traffic does not fix a leak.",
+                "More leads just expose bad framing.",
+                "You do not have a top-of-funnel problem.",
+                "You have a conviction problem.",
+                "Fix the core thesis first.",
+                "Then open the gates."
+            ],
+            "caption": "Throwing ad spend at an unclear offer is just an expensive way to burn out. Diagnose the fundamental gap in your messaging before buying more attention. comment FILL",
+            "hashtags": [
+                "high ticket coaching",
+                "coaching business",
+                "offer positioning",
+                "premium clients",
+                "sales psychology",
+                "coaching sales",
+                "business strategy",
+                "client acquisition"
+            ],
+            "dm_trigger": "FILL",
+            "theme_note": "Midnight black canvas with hairline brushed gold borders and razor-sharp white editorial typography.",
+            "post_date": "2026-12-03"
+        },
+        {
+            "for_day": "Thursday",
+            "post_number": 1,
+            "post_type": "Belief-Shift Carousel",
+            "row": "Thu–Sat",
+            "topic": "Coaching",
+            "option_label": "Credential Trap",
+            "source_mix": "Instagram",
+            "belief_shifted": "more credentials justify higher prices -> credentials compensate for missing conviction",
+            "scroll_stop": "Stops coaches who hide behind certificates instead of owning the outcome.",
+            "slides": [
+                "Certificates do not command premium fees.",
+                "They signal a lack of certainty.",
+                "Buyers do not care about your diploma.",
+                "They care about your clarity.",
+                "Drop the resume listing.",
+                "Sell the inevitable outcome."
+            ],
+            "caption": "Listing every certification you hold tells the market you are qualified to assist, not qualified to lead. High-earning clients want a leader, not a resume. comment FILL",
+            "hashtags": [
+                "high ticket coaching",
+                "coaching business",
+                "offer positioning",
+                "premium clients",
+                "sales psychology",
+                "coaching sales",
+                "business strategy",
+                "client acquisition"
+            ],
+            "dm_trigger": "FILL",
+            "theme_note": "Midnight black canvas with hairline brushed gold borders and razor-sharp white editorial typography.",
+            "post_date": "2026-12-03"
+        }
+    ],
+    "ideas": [
+        {
+            "topic": "Coaching",
+            "score": 95,
+            "category": "mindset",
+            "why": "Attacks the obsession with follower count over buyer intent.",
+            "hook": "Your audience size is not your bottleneck.",
+            "linkedin_post": "Most coaches spend years trying to grow an audience when their current following contains enough latent capital to fill their roster ten times over.\n\nThe bottleneck is not reach.\n\nThe bottleneck is a message that speaks to everybody and convicts nobody.\n\nWhen your copy lacks a sharp edge, you attract spectators who consume everything and purchase nothing.\n\nStop chasing numbers.\n\nSharpen the argument.\n\nAre you still optimizing for vanity metrics or real business outcomes?",
+            "x_hook": "Your audience size is not your bottleneck. Your lack of a sharp argument is.",
+            "inspired_by_title": "Motivation is powerful, but it's unreliable."
+        },
+        {
+            "topic": "Coaching",
+            "score": 92,
+            "category": "mechanism",
+            "why": "Reframes the DM conversation from pitching to diagnosis.",
+            "hook": "Stop pitching in the DMs.",
+            "linkedin_post": "The moment you pitch your program in a direct message, you lose all leverage.\n\nPremium prospects do not want to be sold.\n\nThey want to be diagnosed by someone who understands their operational bottleneck better than they do.\n\nShift from pitching features to dissecting their flawed assumptions.\n\nWhen you diagnose accurately, the sale happens before you ever state your price.\n\nHow do you currently handle inbound conversations?",
+            "x_hook": "Stop pitching in the DMs. Start diagnosing their operational blind spots.",
+            "inspired_by_title": "How do you know if a prospect is actually serious?"
+        },
+        {
+            "topic": "Coaching",
+            "score": 90,
+            "category": "coaching-business",
+            "why": "Challenges the hustle culture narrative in scaling a coaching offer.",
+            "hook": "Grinding harder will not fix a weak offer.",
+            "linkedin_post": "Working sixteen-hour days does not signal dedication.\n\nIt often signals an unrefined business model that relies entirely on brute force.\n\nIf your calendar is packed with low-value conversations, more hustle only accelerates burnout.\n\nStep back and audit the architecture of your offer.\n\nFix the positioning, tighten the terms, and let the right clients qualify themselves.\n\nWhat part of your daily routine is just busywork disguised as progress?",
+            "x_hook": "Grinding harder will not fix a weak offer. It just burns you out faster.",
+            "inspired_by_title": "Discipline is doing what needs to be done"
+        },
+        {
+            "topic": "Coaching",
+            "score": 88,
+            "category": "mindset",
+            "why": "Flips the script on discounting and price resistance.",
+            "hook": "Price resistance is a symptom of poor framing.",
+            "linkedin_post": "When a prospect says your program is too expensive, they are not rejecting your number.\n\nThey are rejecting your narrative.\n\nThey do not see the cost of inaction outweighing the cost of admission.\n\nLowering your price does not solve this.\n\nIt only attracts a client base that demands more hand-holding for less return.\n\nFix the story and the objection disappears.\n\nWhen was the last time you rewrote your core offer thesis?",
+            "x_hook": "Price resistance is not about money. It is about a broken narrative.",
+            "inspired_by_title": "Rating The WORST Gym Beginner Mistakes"
+        },
+        {
+            "topic": "Coaching",
+            "score": 87,
+            "category": "mechanism",
+            "why": "Calls out the trap of selling tactics instead of transformation.",
+            "hook": "You sell tactics when you lack conviction.",
+            "linkedin_post": "Listing out modules, templates, and weekly calls is a desperate attempt to prove value through volume.\n\nSophisticated buyers do not want more homework.\n\nThey want a proven path out of a specific bottleneck.\n\nWhen you sell tools, you compete on price against automated software.\n\nWhen you sell certainty, you dictate your own terms.\n\nWhat are you actually selling in your DMs?",
+            "x_hook": "You sell tactics when you lack the conviction to sell an outcome.",
+            "inspired_by_title": "Obsession beats talent when talent quits"
+        },
+        {
+            "topic": "Coaching",
+            "score": 85,
+            "category": "aesthetic",
+            "why": "Exposes the danger of chasing broad appeal in positioning.",
+            "hook": "Trying to appeal to everyone kills authority.",
+            "linkedin_post": "Authority cannot exist in a vacuum of general consensus.\n\nTo be polarizing to the market is a prerequisite for high-ticket conversion.\n\nIf your messaging offends no one, it convinces no one.\n\nStop diluting your perspective to keep the masses comfortable.\n\nDraw the line in the sand and let the wrong prospects filter themselves out.\n\nWho is your content deliberately designed to repel?",
+            "x_hook": "If your messaging offends no one, it convinces no one.",
+            "inspired_by_title": "Most people don’t realize they’re being controlled by patterns"
+        }
+    ],
+    "winning_templates": [
+        {
+            "template": "Your ___ isn't underpriced. It's under-positioned.",
+            "why_it_works": "Directly shifts the blame from external market conditions to internal positioning errors.",
+            "proof": "Your program isn't underpriced. It's under-positioned."
+        },
+        {
+            "template": "You think ___ is the problem. It is actually a symptom of ___.",
+            "why_it_works": "Instantly disconnects the coach from surface-level symptoms and points to the root strategic flaw.",
+            "proof": "Traffic does not fix a leak. More leads just expose bad framing."
+        },
+        {
+            "template": "Stop trying to ___. Start owning ___.",
+            "why_it_works": "High-status imperative that strips away ineffective hustle habits and replaces them with authority.",
+            "proof": "Stop pitching in the DMs. Start diagnosing their operational blind spots."
+        }
+    ],
+    "generated_at": "2026-12-02 02:45 UTC",
+    "rest_day": false,
+    "post_date": "2026-12-03",
+    "for_day": "Thursday",
+    "instagram_grid": {
+        "for_day": "Thursday",
+        "post_number": 1,
+        "post_type": "Belief-Shift Carousel",
+        "row": "Thu–Sat",
+        "topic": "Coaching",
+        "option_label": "Value Trap",
+        "source_mix": "Instagram",
+        "belief_shifted": "giving away more value solves conversion -> giving away more value destroys perceived authority",
+        "scroll_stop": "Stops coaches who think heavy content volume will convince skeptical premium prospects.",
+        "slides": [
+            "Free value does not build trust.",
+            "It signals desperation.",
+            "Prospects buy certainty, not information.",
+            "Information creates doubt.",
+            "Authority demands restraint.",
+            "Silence closes premium deals."
+        ],
+        "caption": "More content never fixed a broken pipeline. It just exhausts you while prospects look elsewhere for direction. Real buyers want an architect, not an open-source library. comment FILL",
+        "hashtags": [
+            "high ticket coaching",
+            "coaching business",
+            "offer positioning",
+            "premium clients",
+            "sales psychology",
+            "coaching sales",
+            "business strategy",
+            "client acquisition"
+        ],
+        "dm_trigger": "FILL",
+        "theme_note": "Midnight black canvas with hairline brushed gold borders and razor-sharp white editorial typography.",
+        "post_date": "2026-12-03"
+    }
+}
